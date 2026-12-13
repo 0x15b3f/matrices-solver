@@ -65,3 +65,6 @@ app.js       الحساب والعرض (كسور دقيقة + كل المواض�
 
 - **الصفحة:** افتح `index.html` — أو من GitHub Pages لو فعّلتها.
 - **مذكرة المصفوفات:** BAS012 — Engineering Mathematics (2)، 14 صفحة، 13 موضوع.
+
+
+<!-- rebuild trigger -->
